@@ -46,3 +46,31 @@ body {
 .tarjeta a:hover {
   text-decoration: underline;
 }
+
+header,
+footer {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+header {
+  margin-bottom: 2rem;
+}
+
+footer {
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid #d1d5db;
+  font-size: 0.95rem;
+  color: #4b5563;
+}
+
+footer a {
+  color: #0969da;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
