@@ -1,0 +1,48 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 2rem;
+  background-color: #f5f7fa;
+  color: #1f2937;
+}
+
+.proyectos {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.grid-proyectos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.tarjeta {
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  padding: 1.25rem;
+}
+
+.tarjeta h3 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.stack {
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: #374151;
+}
+
+.tarjeta a {
+  display: inline-block;
+  margin-top: 0.5rem;
+  color: #0969da;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.tarjeta a:hover {
+  text-decoration: underline;
+}
